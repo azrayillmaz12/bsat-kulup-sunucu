@@ -1,0 +1,2 @@
+drwxrwxr-x 2 azra kulup 4096 Dec 18 23:09 /srv/kulup
+kulup:x:1001:azra
